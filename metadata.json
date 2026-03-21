@@ -1,0 +1,8 @@
+{
+  "name": "Krishi Bandhu: Your AI Farming Assistant",
+  "description": "A multilingual, production-ready agricultural chatbot using the Google Gemini API. It provides real-time farming advice, pest identification via images, weather updates, and more, all through an intuitive chat interface with text, voice, and image support.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
